@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roblox Studio — Lunar</title>
+  <meta name="description" content="Lunar in Roblox Studio: scripting, UI, VFX and animation. 5+ years building games and systems in Luau." />
+  <link rel="canonical" href="https://lunardevloper.github.io/roblox.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lunar" />
+  <meta property="og:url" content="https://lunardevloper.github.io/roblox.html" />
+  <meta property="og:title" content="Lunar — Roblox Studio" />
+  <meta property="og:description" content="I work on everything in the engine: scripts, UI, VFX and basic animation. See the games." />
+  <meta property="og:image" content="https://lunardevloper.github.io/static/img/og-roblox.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lunar logo next to the words: i work on everything in roblox studio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" type="image/png" href="static/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Lunar — home">
+      <img src="static/img/lunar-mark.webp" alt="" class="brand__mark" />
+      <span class="brand__name">lunar</span>
+      <span class="brand__sep">·</span>
+      <span class="brand__page">roblox studio</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#skills" data-cursor="go">skills</a>
+      <a href="#games" data-cursor="go">games</a>
+      <a href="#unreleased" data-cursor="go">unreleased</a>
+      <a href="#clips" data-cursor="go">clips</a>
+      <a href="#contact" class="nav__cta" data-cursor="hi">get in touch</a>
+    </nav>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero hero--studio" data-theme="dark">
+      <div class="diag diag--b" aria-hidden="true"></div>
+      <div class="studio-intro">
+        <h1 class="hero__title">
+          <span class="line reveal">i work on</span>
+          <span class="line reveal">everything in</span>
+          <span class="line reveal">roblox studio.</span>
+        </h1>
+        <div>
+          <p class="hero__sub reveal" data-pt="Sei mexer em tudo dentro da engine: <b>scripts</b>, <b>UI</b>, <b>VFX</b> e o básico de <b>animação</b>. São <b>5+ anos</b> de Roblox.">
+            I know my way around the whole engine: <b>scripts</b>, <b>UI</b>, <b>VFX</b>
+            and the basics of <b>animation</b>. <b>5+ years</b> on Roblox.
+          </p>
+          <div class="hero__ctas reveal">
+            <a href="#games" class="btn btn--light" data-cursor="go">see the games</a>
+            <a href="#contact" class="btn btn--ghost" data-cursor="hi">get in touch</a>
+          </div>
+        </div>
+      </div>
+      <div class="skills" id="skills"></div>
+      <div class="reel reveal" id="reel"></div>
+    </section>
+
+    <section class="games" id="games" data-theme="dark">
+      <header class="sec-head">
+        <h2 class="sec-title reveal">games<span class="dot">.</span></h2>
+      </header>
+      <div id="gameList"></div>
+    </section>
+
+    <section class="games" id="unreleased" data-theme="dark">
+      <header class="sec-head">
+        <h2 class="sec-title reveal">unreleased<span class="dot">.</span></h2>
+        <p class="sec-lead reveal">Projects that are not public.</p>
+      </header>
+      <div id="unreleasedList"></div>
+    </section>
+
+    <section id="clips" data-theme="dark">
+      <header class="sec-head">
+        <h2 class="sec-title reveal">clips<span class="dot">.</span></h2>
+        <p class="sec-lead reveal">Things working, recorded in the engine.</p>
+      </header>
+      <div class="filters" id="clipFilters" role="group" aria-label="Filter clips"></div>
+      <ul class="clips__grid" id="clipGrid"></ul>
+    </section>
+
+    <section class="contact" id="contact" data-theme="dark">
+      <div class="diag diag--c" aria-hidden="true"></div>
+      <h2 class="contact__title reveal">got a game<span class="dot">?</span></h2>
+      <p class="contact__lead reveal">Tell me what it needs: a system, an interface, an effect, or all of it.</p>
+      <div class="contact__links reveal" id="contactLinks"></div>
+    </section>
+  </main>
+
+  <footer class="footer" data-theme="dark">
+    <div class="footer__big" aria-hidden="true">LUNAR</div>
+    <div class="footer__row">
+      <span class="mono">© <span id="year">2026</span> Lunar / Rafael</span>
+      <a href="index.html" class="mono back-top" data-cursor="go">home</a>
+      <a href="#top" class="mono back-top" data-cursor="↑">top ↑</a>
+    </div>
+  </footer>
+
+  <div class="mobile-nav" aria-hidden="true">
+    <a href="index.html">home</a>
+    <a href="#skills">skills</a>
+    <a href="#games">games</a>
+    <a href="#unreleased">unreleased</a>
+    <a href="#clips">clips</a>
+    <a href="#contact">get in touch</a>
+  </div>
+
+  <dialog class="card" id="personCard" aria-labelledby="personName">
+    <button class="card__close">close</button>
+    <div class="person"></div>
+  </dialog>
+
+  <dialog class="player" id="player" aria-label="Video player">
+    <div class="player__bar"><span class="player__title"></span><button class="player__close">close</button></div>
+    <div class="player__media"></div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/roblox-data.js"></script>
+  <script src="js/roblox.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+</body>
+</html>

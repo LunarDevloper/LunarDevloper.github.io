@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lunar — Roblox Developer & Back-end</title>
+  <meta name="description" content="Lunar: Roblox Studio developer, 5+ years. Luau systems, back-end with Node.js, Express and SQL. Few pieces. Every cut has a purpose." />
+  <link rel="canonical" href="https://lunardevloper.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lunar" />
+  <meta property="og:url" content="https://lunardevloper.github.io/" />
+  <meta property="og:title" content="Lunar — Roblox Developer &amp; Back-end" />
+  <meta property="og:description" content="5+ years on Roblox. Games, Luau systems, UI, VFX and back-end." />
+  <meta property="og:image" content="https://lunardevloper.github.io/static/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lunar logo next to the words: i build roblox systems" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" type="image/png" href="static/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <div class="loader" aria-hidden="true">
+    <img class="loader__mark" src="static/img/lunar-mark.webp" alt="" />
+    <div class="loader__bar"><span></span></div>
+    <div class="loader__count mono">000</div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Lunar — home">
+      <img src="static/img/lunar-mark.webp" alt="" class="brand__mark" />
+      <span class="brand__name">lunar</span>
+      <span class="brand__sep">·</span>
+      <span class="brand__mode">
+        <button class="mode is-active" data-mode="roblox">roblox</button>
+        <span>⊕</span>
+        <button class="mode" data-mode="backend">back-end</button>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#games" data-cursor="go">games</a>
+      <a href="roblox.html" data-cursor="go">roblox studio</a>
+      <a href="#index" data-cursor="go">method</a>
+      <a href="#code" data-cursor="go">code</a>
+      <a href="#stack" data-cursor="go">stack</a>
+      <a href="#contact" class="nav__cta" data-cursor="hi">get in touch</a>
+    </nav>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" data-theme="dark">
+      <div class="diag diag--a" aria-hidden="true"></div>
+      <div class="diag diag--b" aria-hidden="true"></div>
+
+      <div class="hero__copy">
+        <p class="eyebrow reveal">lunar / roblox developer — 2026</p>
+        <h1 class="hero__title">
+          <span class="line reveal">i build</span>
+          <span class="line reveal">the systems behind</span>
+          <span class="line reveal hero__rotator-line">
+            <span class="rotator" aria-live="polite"><span class="rotator__word">combat</span></span><span class="rotator__q">.</span>
+          </span>
+        </h1>
+        <p class="hero__sub reveal" data-pt="Desenvolvedor <b>Roblox Studio</b>. <b>5+ anos</b> de <b>Luau</b>. Back-end com <b>Node.js</b>, <b>Express</b> e <b>SQL</b>.">
+          <b>Roblox Studio</b> developer. <b>5+ years</b> in <b>Luau</b>.
+          Back-end with <b>Node.js</b>, <b>Express</b> and <b>SQL</b>.
+        </p>
+        <div class="hero__ctas reveal">
+          <a href="#games" class="btn btn--light" data-cursor="go">see the games</a>
+          <a href="#contact" class="btn btn--ghost" data-cursor="hi">get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero__stage" aria-label="Lunar symbol in 3D">
+        <canvas id="lunar3d"></canvas>
+        <img class="hero__fallback" src="static/img/lunar-mark.webp" alt="Lunar symbol" />
+        <span class="hero__orbit" aria-hidden="true"></span>
+        <svg class="hero__star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0 C54 38 62 46 100 50 C62 54 54 62 50 100 C46 62 38 54 0 50 C38 46 46 38 50 0Z"/></svg>
+      </div>
+
+      <div class="hero__foot">
+        <span class="mono">one symbol. one presence.</span>
+        <span class="mono scroll-hint">scroll ↓</span>
+      </div>
+    </section>
+
+    <section class="marquees" data-theme="dark" aria-label="Tools">
+      <p class="marquees__lead reveal">built with <b>Roblox Studio</b>, shipped as <b class="marquees__focus">systems</b></p>
+      <div class="marquee" data-speed="38"></div>
+      <div class="marquee marquee--rev" data-speed="46"></div>
+      <div class="marquee" data-speed="52"></div>
+    </section>
+
+    <section class="featured" id="games" data-theme="dark">
+      <header class="sec-head">
+        <h2 class="sec-title reveal">games<span class="dot">.</span></h2>
+      </header>
+      <div class="featured__grid" id="featuredGrid"></div>
+    </section>
+
+    <a class="studio-link" href="roblox.html" data-cursor="go">
+      <strong>inside roblox studio</strong>
+      <span>All projects and skills →</span>
+    </a>
+
+    <section class="process" data-theme="light">
+      <div class="process__item reveal">
+        <span class="process__n">1</span>
+        <h2 class="process__t">brief</h2>
+        <p>Send the idea or the problem. We define what the system has to do.</p>
+        <a href="#contact" class="link-arrow" data-cursor="hi">let's talk →</a>
+      </div>
+      <div class="process__item reveal">
+        <span class="process__n">2</span>
+        <h2 class="process__t">build</h2>
+        <p>Modular code. Declarative rules. One entry point. New cases are data.</p>
+        <a href="#code" class="link-arrow" data-cursor="view">see the code →</a>
+      </div>
+      <div class="process__item reveal">
+        <span class="process__n">3</span>
+        <h2 class="process__t">scale</h2>
+        <p>Small pieces that do one thing. The game grows without rewrites.</p>
+        <a href="#stack" class="link-arrow" data-cursor="view">stack →</a>
+      </div>
+    </section>
+
+    <section class="index" id="index" data-theme="light">
+      <header class="sec-head">
+        <h2 class="sec-title reveal">index</h2>
+        <p class="sec-lead reveal">How I write code. Four rules.</p>
+      </header>
+      <ol class="index__list" id="indexList"></ol>
+    </section>
+
+    <div id="chapters"></div>
+
+    <section class="codex" id="code" data-theme="dark">
+      <header class="sec-head">
+        <p class="eyebrow reveal">05 / code</p>
+        <h2 class="sec-title reveal">code<span class="dot">.</span></h2>
+        <p class="sec-lead reveal">Patterns I use in every system. Pick one.</p>
+      </header>
+      <div class="filters reveal" role="tablist" aria-label="Filter by language"></div>
+      <div class="codex__body">
+        <ol class="codex__list" id="snippetList"></ol>
+        <article class="codex__panel reveal" aria-live="polite">
+          <div class="code__bar">
+            <span></span><span></span><span></span>
+            <em class="mono codex__file"></em>
+            <button class="codex__copy mono" data-cursor="copy">copy</button>
+          </div>
+          <p class="codex__desc"></p>
+          <pre class="codex__pre mono"><code class="codex__code"></code></pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="stack" id="stack" data-theme="light">
+      <header class="sec-head">
+        <p class="eyebrow reveal">06 / toolkit</p>
+        <h2 class="sec-title reveal">stack<span class="dot">.</span></h2>
+        <p class="sec-lead reveal">Roblox is the craft. The rest supports, connects and ships it.</p>
+      </header>
+      <div class="stack__grid" id="stackGrid"></div>
+
+      <div class="code reveal">
+        <div class="code__bar"><span></span><span></span><span></span><em class="mono">Lunar.luau</em></div>
+        <pre class="mono"><code data-highlight="snip-profile"></code></pre>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" data-theme="dark">
+      <div class="diag diag--c" aria-hidden="true"></div>
+      <p class="eyebrow reveal">07 / contact</p>
+      <h2 class="contact__title reveal">what's next<span class="dot">?</span></h2>
+      <p class="contact__lead reveal">Kept it short. Send me the details.</p>
+      <div class="contact__links reveal" id="contactLinks"></div>
+    </section>
+  </main>
+
+  <footer class="footer" data-theme="dark">
+    <div class="footer__big" aria-hidden="true">LUNAR</div>
+    <div class="footer__row">
+      <span class="mono">© <span id="year">2026</span> Lunar / Rafael</span>
+      <span class="mono">few pieces. every cut has a purpose.</span>
+      <a href="#top" class="mono back-top" data-cursor="↑">top ↑</a>
+    </div>
+  </footer>
+
+  <div class="mobile-nav" aria-hidden="true">
+    <a href="#games">games</a>
+    <a href="roblox.html">roblox studio</a>
+    <a href="#index">method</a>
+    <a href="#code">code</a>
+    <a href="#stack">stack</a>
+    <a href="#contact">get in touch</a>
+  </div>
+
+<script type="text/plain" id="snip-profile">
+local Lunar = {
+	Role = `Roblox Developer`;
+	Experience = `5+ years`;
+	Main = { `Roblox Studio`, `Luau` };
+	Backend = { `Node.js`, `Express`, `SQL`, `.NET` };
+	Style = { `Modular`, `Data-driven`, `Single entry point`, `Reusable pieces` };
+};
+
+return Lunar;
+</script>
+
+<script type="text/plain" id="snip-rules">
+-- // TYPES ;;
+export type Rule = {
+	StackAmount: number?;
+	UID: boolean?;
+	Equippable: boolean?;
+	CanLock: boolean?;
+	MaxSlots: number;
+};
+
+-- // API ;;
+return {
+	Items = { StackAmount = 999; MaxSlots = 200; };
+	Pets = { UID = true; Equippable = true; CanLock = true; MaxSlots = 150; };
+	Weapons = { UID = true; Equippable = true; MaxSlots = 60; };
+	Essences = { StackAmount = 9999; MaxSlots = 50; };
+} :: { [string]: Rule };
+</script>
+
+<script type="text/plain" id="snip-engine">
+-- // API ;;
+function Module.Add(Player: Player, InvId: string, ItemId: string, Amount: number): Result
+	local Rule = Rules[InvId];
+	if not Rule then
+		return { Ok = false; Error = `Unknown inventory: {InvId}`; };
+	end;
+
+	local Inv = Module.Get(Player, InvId);
+	if Rule.StackAmount then
+		local Current = Inv[ItemId] or 0;
+		Inv[ItemId] = math.min(Current + Amount, Rule.StackAmount);
+	else
+		for _ = 1, Amount do
+			if Module.Count(Inv) >= Rule.MaxSlots then
+				return { Ok = false; Error = `Inventory full`; };
+			end;
+
+			Inv[HTTPS:GenerateGUID(false)] = { Id = ItemId; Locked = false; };
+		end;
+	end;
+
+	Callbacks.Fire(`Added`, InvId, Player, ItemId, Amount);
+	return { Ok = true; };
+end;
+</script>
+
+<script type="text/plain" id="snip-directory">
+-- // FRAMEWORK ;;
+local Types = require(`../Types`);
+
+-- // API ;;
+return {
+	DisplayName = `Forest Essence`;
+	Rarity = `Rare`;
+	Inventory = `Essences`;
+	Price = 250;
+	Icon = `rbxassetid://0`;
+	Stats = { Damage = 1.15; Luck = 1.05; };
+} :: Types.Item;
+</script>
+
+<script type="text/plain" id="snip-route">
+-- // API ;;
+Endpoint.Route(`Game/Inventory/{Action}`, function(Player: Player, Action: string, Payload: any): Result
+	local Handler = Actions[Action];
+	if not Handler then
+		return { Ok = false; Error = `Unknown action`; };
+	end;
+
+	if typeof(Payload) ~= `table` or typeof(Payload.InvId) ~= `string` then
+		return { Ok = false; Error = `Bad payload`; };
+	end;
+
+	if not Helmet.Allow(Player, `Inventory`, 0.25) then
+		return { Ok = false; Error = `Too fast`; };
+	end;
+
+	return Handler(Player, Payload);
+end);
+</script>
+
+<script type="text/plain" id="snip-hitbox">
+-- // SERVICES ;;
+local WPS = game:GetService(`Workspace`);
+
+-- // API ;;
+function Module.Cast(Attacker: Model, CF: CFrame, Size: Vector3, OnHit: (Model) -> ())
+	local Params = OverlapParams.new();
+	Params.FilterType = Enum.RaycastFilterType.Include;
+	Params.FilterDescendantsInstances = { WPS._ENEMIES, WPS._CHARACTERS };
+
+	local Hit = {};
+	for _, Part in WPS:GetPartBoundsInBox(CF, Size, Params) do
+		local Target = Part:FindFirstAncestorWhichIsA(`Model`);
+		if not Target or Target == Attacker or Hit[Target] then continue; end;
+		if not Target:GetAttribute(`Alive`) then continue; end;
+
+		Hit[Target] = true;
+		OnHit(Target);
+	end;
+end;
+</script>
+
+<script type="text/plain" id="snip-slot">
+-- // API ;;
+function Slot.new(Parent: GuiObject, Data: SlotData)
+	local self = setmetatable({}, Meta);
+	self.Frame = Template:Clone();
+	self.Signals = SignalManager.new();
+
+	self.Frame.Icon.Image = Data.Icon;
+	self.Frame.Amount.Text = if Data.Amount > 1 then `x{Data.Amount}` else ``;
+	self.Frame.Size = UDim2.fromScale(0.2, 0.2);
+
+	for _, Info in Data.Infos or {} do
+		Infos[Info](self.Frame, Data);
+	end;
+
+	self.Signals:Add(self.Frame.Activated:Connect(function()
+		Data.OnClick(Data);
+	end));
+
+	self.Frame.Parent = Parent;
+	return self;
+end;
+
+function Meta:Destroy()
+	self.Signals:ClearConnections();
+	self.Frame:Destroy();
+end;
+</script>
+
+<script type="text/plain" id="snip-api">
+// One route, every resource.
+router.get("/:resource/:id", async (req, res) => {
+  const table = RESOURCES[req.params.resource];
+  if (!table) return res.status(404).json({ error: "Unknown resource" });
+
+  const id = Number(req.params.id);
+  if (!Number.isInteger(id)) return res.status(400).json({ error: "Bad id" });
+
+  const { rows } = await db.query(`SELECT * FROM ${table} WHERE id = $1`, [id]);
+  if (!rows.length) return res.status(404).json({ error: "Not found" });
+
+  res.json(rows[0]);
+});
+</script>
+
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
+  <script src="js/data.js"></script>
+  <script src="js/roblox-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script type="module" src="js/scene.js"></script>
+</body>
+</html>
