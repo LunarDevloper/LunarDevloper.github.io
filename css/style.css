@@ -487,6 +487,10 @@ section { position: relative; padding: clamp(96px, 14vw, 180px) var(--pad); }
 
 .team p { font-size: 14px; color: var(--ash); margin-bottom: 10px; }
 .team ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.game__desc a { color: var(--white); text-decoration: underline; text-underline-offset: 4px; }
+.game__desc + .game__desc { margin-top: 10px; }
+.team li { display: flex; align-items: center; }
+.team span { font-weight: 700; }
 .team button { display: flex; align-items: center; gap: 10px; font-weight: 700; }
 .team button:hover { text-decoration: underline; text-underline-offset: 4px; }
 .team img { border-radius: 50%; background: var(--graphite); }

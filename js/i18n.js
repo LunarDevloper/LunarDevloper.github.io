@@ -117,6 +117,17 @@
     "A different kind of anime game: one central boss in an arena. You attack it with abilities and buy pets, skills and new attacks along the way.": "Um jogo de anime bem diferente: um boss central em uma arena. Você ataca ele com habilidades e vai comprando pets, skills e ataques novos.",
     "The lobby, with the boss upgrader": "O lobby, com o upgrade de bosses", "The skills shop": "A loja de skills", "The abilities inventory": "O inventário de habilidades",
 
+    "I made this game with a team.": "Fiz este jogo em equipe.", "and others": "e outras pessoas", "battlegrounds": "battlegrounds",
+    "A Battlegrounds game, in the style of": "Um jogo de Battlegrounds, no estilo do",
+    "It was a long time ago. I don't remember everyone who helped, and all I still have are the files and the videos.": "Faz muito tempo. Não lembro de todas as pessoas que ajudaram, e só tenho os arquivos e os vídeos.",
+    "I made this game with Mariano. I also did the UI.": "Fiz este jogo com o Mariano. Também fiz as UIs.", "anime simulator": "simulador de anime",
+    "An anime simulator, in the style of": "Um simulador de anime, no estilo do",
+    "The map, with enemies and the HUD": "O mapa, com inimigos e o HUD", "The star that opens to reveal a unit": "A estrela que abre e revela uma unidade",
+    "A rare unit revealed": "Uma unidade rara revelada", "The loading screen": "A tela de loading",
+    "What I built": "O que eu desenvolvi", "Moveset": "Moveset", "Top Bar": "Top Bar",
+    "A combat test, on video": "Um teste de combate, em vídeo", "The arena": "A arena", "The arena, seen from the stands": "A arena, vista da arquibancada",
+    "A character in the arena, on video": "Um personagem na arena, em vídeo",
+
     "61.9K": "61,9 mil", "8.2M+": "8,2 mi+", "subscribers": "inscritos", "views": "visualizações", "videos": "vídeos",
     "YouTube, December 2026": "YouTube, dezembro de 2026",
     "A legend of": "Uma lenda do", "One of the owners of": "Um dos donos do",

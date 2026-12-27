@@ -23,7 +23,7 @@
     if (!keys.length) return "";
     const list = keys
       .map((k) => [k, S.people[k]])
-      .map(([k, p]) => `<li><button data-person="${esc(k)}" aria-haspopup="dialog" data-cursor="view"><img src="${esc(p.avatar)}" alt="" width="40" height="40" />${esc(p.name)}</button></li>`)
+      .map(([k, p]) => !p ? `<li><span>${esc(k)}</span></li>` : `<li><button data-person="${esc(k)}" aria-haspopup="dialog" data-cursor="view"><img src="${esc(p.avatar)}" alt="" width="40" height="40" />${esc(p.name)}</button></li>`)
       .join("");
     return `<div class="team"><p>Worked with</p><ul>${list}</ul></div>`;
   }
@@ -68,15 +68,15 @@
         <div class="game__info">
           <h3 class="game__name">${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.title)}" width="1120" height="492" />` : esc(p.title)}</h3>
           ${p.role ? `<p class="game__role">${esc(p.role)}</p>` : ""}
-          <p class="game__desc">${esc(p.desc)}</p>
+          ${p.style ? `<p class="game__desc">${esc(p.style.text)} <a href="${esc(p.style.url)}"${p.style.url.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}>${esc(p.style.link)}</a></p>` : ""}
+          ${p.desc ? `<p class="game__desc">${esc(p.desc)}</p>` : ""}
           <ul class="game__facts">${facts.map((f) => `<li class="tag">${esc(f)}</li>`).join("")}</ul>
           ${team(p.team)}
           ${p.url ? `<a class="btn btn--light" href="${esc(p.url)}" target="_blank" rel="noopener" data-cursor="play">play on roblox</a>` : ""}
         </div>
         ${p.systems?.length ? `
           <div class="systems">
-            <h4>Some of the systems I built</h4>
-            <p>Only part of what I developed for this game.</p>
+            ${p.allSystems ? "<h4>What I built</h4>" : "<h4>Some of the systems I built</h4><p>Only part of what I developed for this game.</p>"}
             <ul>${p.systems.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
           </div>` : ""}
       </article>`;

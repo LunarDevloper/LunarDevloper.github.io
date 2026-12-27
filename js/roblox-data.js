@@ -73,6 +73,42 @@ window.LUNAR.studio = {
         { src: "static/img/anime-boss-fighters/abilities.webp", alt: "The abilities inventory" },
       ],
     },
+    {
+      title: "Project Valkyrie",
+      years: "2021/2022",
+      facts: ["battlegrounds"],
+      role: "I made this game with a team.",
+      style: { text: "A Battlegrounds game, in the style of", link: "The Strongest Battlegrounds", url: "https://www.roblox.com/games/10449761463/The-Strongest-Battlegrounds" },
+      desc: "It was a long time ago. I don't remember everyone who helped, and all I still have are the files and the videos.",
+      team: ["Liori", "Almeida", "and others"],
+      systems: ["Combat", "Moveset", "Data", "Top Bar"],
+      allSystems: true,
+      shots: [
+        { src: "static/video/valkyrie-combat.mp4", poster: "static/img/project-valkyrie/combat-poster.webp", alt: "A combat test, on video" },
+        { src: "static/img/project-valkyrie/arena.webp", alt: "The arena" },
+        { src: "static/img/project-valkyrie/arena-stands.webp", alt: "The arena, seen from the stands" },
+        { src: "static/video/valkyrie-arena.mp4", poster: "static/img/project-valkyrie/arena-poster.webp", alt: "A character in the arena, on video" },
+      ],
+    },
+    {
+      title: "Anime Ascension",
+      years: "2020/2021",
+      facts: ["anime simulator"],
+      role: "I made this game with Mariano. I also did the UI.",
+      style: { text: "An anime simulator, in the style of", link: "Anime Soulborn Simulator", url: "#anime-soulborn-simulator" },
+      team: ["Mariano"],
+      systems: [
+        "Inventory", "Combat", "Data", "Shop", "Monetization", "Dash", "Run", "Skills",
+        "Quests", "Index", "Daily Rewards", "Group Rewards",
+        "Enemies System", "Powers Gacha", "Pets Gacha", "Interacts",
+      ],
+      shots: [
+        { src: "static/img/anime-ascension/gameplay.webp", alt: "The map, with enemies and the HUD" },
+        { src: "static/img/anime-ascension/star.webp", alt: "The star that opens to reveal a unit" },
+        { src: "static/img/anime-ascension/unit.webp", alt: "A rare unit revealed" },
+        { src: "static/img/anime-ascension/loading.webp", alt: "The loading screen" },
+      ],
+    },
   ],
 
   games: [
@@ -80,7 +116,7 @@ window.LUNAR.studio = {
       title: "Anime Soulborn Simulator",
       featured: true,
       systems: [
-        "Inventory", "Combat", "Data", "Shop", "Monetization", "Dash", "Run", "Skills", "Ultimates",
+        "Inventory", "Combat", "Data", "Shop", "Monetization", "Dash", "Run", "Skills",
         "Quests", "Index", "Daily Rewards", "Group Rewards", "Time Rewards",
         "Enemies System", "Craft System", "Upgrade System", "Powers Gacha", "Pets Gacha", "Interacts",
       ],
